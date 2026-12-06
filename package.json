@@ -35,7 +35,8 @@
     "check": "nu scripts/ci/quality_gate.nu"
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "*"
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
   },
   "overrides": {
     "undici": "8.14.0",
@@ -46,9 +47,7 @@
   "devDependencies": {
     "@earendil-works/pi-coding-agent": "^1.8.0",
     "@types/bun": "^1.4.5",
-    "typescript": "^7.0.2"
-  },
-  "dependencies": {
+    "typescript": "^7.0.2",
     "typebox": "^1.4.8"
   }
 }
