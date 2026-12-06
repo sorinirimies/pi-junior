@@ -3,6 +3,12 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.1.7](https://github.com/sorinirimies/pi-junior/releases/tag/v0.1.7) — 2026-12-06
+
+
+### 🐛 Fixes
+
+- Declare typebox as a peer dependency (host-provided) ([`528f426`](https://github.com/sorinirimies/pi-junior/commit/528f4262749879d850b6386e7a43aa6e51cdb753))
 ## [0.1.6](https://github.com/sorinirimies/pi-junior/releases/tag/v0.1.6) — 2026-12-05
 
 
