@@ -10,7 +10,7 @@
     "subagent",
     "model-routing"
   ],
-  "license": "MIT",
+  "license": "MIT OR Apache-2.0",
   "author": "Sorin Albu-Irimies",
   "repository": {
     "type": "git",
@@ -20,7 +20,8 @@
   "files": [
     "extensions",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "LICENSE-APACHE"
   ],
   "pi": {
     "extensions": [
