@@ -3,6 +3,30 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.1.8](https://github.com/sorinirimies/pi-junior/releases/tag/v0.1.8) — 2026-12-14
+
+
+### ✨ Features
+
+- **command:** Ranked autocomplete, models shown right after 'model '; docs: downloads badge ([`677b3d6`](https://github.com/sorinirimies/pi-junior/commit/677b3d66f3ff1c22b0398560fcf69b5da9e3254f))
+
+### 📚 Docs
+
+- **readme:** Add npm downloads badge ([`b745db1`](https://github.com/sorinirimies/pi-junior/commit/b745db18dc4ba1e16039503c24394dbc55d0e790))
+
+### 🔧 Build & CI
+
+- **deps:** Bump hustcer/setup-nu from 3.29 to 3.30 (#3) ([`fd4cad5`](https://github.com/sorinirimies/pi-junior/commit/fd4cad5d4dd726b3f057044c8ea094cdbe8a404f))
+- **deps:** Bump actions/setup-node from 7.1.0 to 7.2.0 (#5) ([`baaa345`](https://github.com/sorinirimies/pi-junior/commit/baaa345643e40da892ab11d5594d9ad28459f486))
+- **deps:** Bump Gitea workflow actions ([`7017cdf`](https://github.com/sorinirimies/pi-junior/commit/7017cdf0e0a686d450dd2ef25735baa7db0cca02))
+- **deps:** Bump taiki-e/install-action from 2.90.12 to 2.90.19 (#6) ([`63e367b`](https://github.com/sorinirimies/pi-junior/commit/63e367b0727a611f382174f32e8c2f9df1a2ad57))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-12-10 (not released) ([`58edd22`](https://github.com/sorinirimies/pi-junior/commit/58edd22ffe4347a9a88a2e1aace0c22038ee700d))
+- Nightly dev-tooling lockfile update 2026-12-11 (not released) ([`b915983`](https://github.com/sorinirimies/pi-junior/commit/b9159833cf367fe1140f99c27a0d4db8be347613))
+- Nightly dev-tooling lockfile update 2026-12-12 (not released) ([`d3d8c35`](https://github.com/sorinirimies/pi-junior/commit/d3d8c3549849b2b6ad642729e89381a22c02539f))
+- **license:** Dual license under MIT OR Apache-2.0 ([`ea318a2`](https://github.com/sorinirimies/pi-junior/commit/ea318a21ff156b94a002186e25509fa6c5a0c049))
 ## [0.1.7](https://github.com/sorinirimies/pi-junior/releases/tag/v0.1.7) — 2026-12-06
 
 
