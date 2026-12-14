@@ -117,7 +117,7 @@ describe("completions", () => {
 	test("model completes the profile, then the model", () => {
 		const ctx = { profiles: ["bulk-reader", "code-writer"], models: ["p/m", "p/other"] };
 		expect(completions("model b", ctx)!.map((c) => c.value)).toEqual(["model bulk-reader "]);
-		expect(completions("model ", ctx)!.length).toBe(4);
+		expect(completions("model ", ctx)!.length).toBe(6);
 		expect(completions("model zz", ctx)).toBeNull();
 		expect(completions("model bulk-reader p/", ctx)!.map((c) => c.value)).toEqual(["model bulk-reader p/m", "model bulk-reader p/other"]);
 		expect(completions("model bulk-reader ", ctx)!.map((c) => c.label)).toEqual(["none", "p/m", "p/other"]);

@@ -209,14 +209,13 @@ export function completions(prefix: string, ctx: CompletionContext = { profiles:
 		const word = m[1]!.toLowerCase();
 		const first = m[2]!;
 		const modelItems = (profile: string, typed: string) =>
-			["none", ...ctx.models]
-				.filter((x) => x.toLowerCase().includes(typed.toLowerCase()))
+			rank(["none", ...ctx.models], typed)
 				.map((x) => ({ value: profile === ALL_PROFILES ? `${word} ${x}` : `${word} ${profile} ${x}`, label: x, description: x === "none" ? "no worker (disables delegation)" : "model" }));
 		if (m[3] === undefined) {
 			// First word: a profile (or alias), or straight to a model for all profiles.
 			const names = [...ctx.profiles, "reader", "writer"].filter((p, i, all) => all.indexOf(p) === i);
 			const profiles = names.filter((p) => p.startsWith(first.toLowerCase())).map((p) => ({ value: `${word} ${p} `, label: p, description: p === "reader" || p === "writer" ? "alias" : "profile" }));
-			const models = first ? modelItems(ALL_PROFILES, first).filter((i) => i.label !== "none").map((i) => ({ ...i, description: "model for all profiles" })) : [];
+			const models = modelItems(ALL_PROFILES, first).filter((i) => i.label !== "none").map((i) => ({ ...i, description: "model for all profiles" }));
 			const out = [...profiles, ...models];
 			return out.length ? out : null;
 		}
@@ -268,6 +267,23 @@ export function completions(prefix: string, ctx: CompletionContext = { profiles:
 		const names = (ctx.profiles.length ? ["all", ...ctx.profiles] : []).filter((p) => p.startsWith(t[1]!)).map((p) => ({ value: `test ${p}`, label: p, description: "profile" }));
 		return names.length ? names : null;
 	}
-	const out = TOP_LEVEL.filter((i) => i.value.startsWith(text.toLowerCase()));
+	// Past the command word with nothing left to suggest: stay quiet instead of echoing the command back.
+	if (/\s/.test(text)) return null;
+	const q = text.toLowerCase();
+	const out = [...TOP_LEVEL.filter((i) => i.label.startsWith(q)), ...TOP_LEVEL.filter((i) => q.length > 2 && !i.label.startsWith(q) && i.label.includes(q))];
 	return out.length > 0 ? out : null;
+}
+
+/** Items matching `typed`: prefix matches first, then every-token substring matches (so `qwen 30b` finds `ollama/qwen3:30b`), case-insensitive. */
+function rank(items: string[], typed: string): string[] {
+	const q = typed.toLowerCase();
+	if (!q) return items;
+	const starts: string[] = [];
+	const contains: string[] = [];
+	for (const x of items) {
+		const l = x.toLowerCase();
+		if (l.startsWith(q) || l.split(/[\/:]/).some((seg) => seg.startsWith(q))) starts.push(x);
+		else if (l.includes(q)) contains.push(x);
+	}
+	return [...starts, ...contains];
 }
