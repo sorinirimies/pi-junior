@@ -1,6 +1,7 @@
 # pi-junior
 
 [![npm](https://img.shields.io/npm/v/pi-junior.svg)](https://www.npmjs.com/package/pi-junior)
+[![Downloads](https://img.shields.io/npm/dm/pi-junior.svg)](https://www.npmjs.com/package/pi-junior)
 [![CI](https://github.com/sorinirimies/pi-junior/actions/workflows/ci.yml/badge.svg)](https://github.com/sorinirimies/pi-junior/actions/workflows/ci.yml)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE)
 [![Audit](https://github.com/sorinirimies/pi-junior/actions/workflows/security.yml/badge.svg)](https://github.com/sorinirimies/pi-junior/actions/workflows/security.yml)
