@@ -3,6 +3,30 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.1.9](https://github.com/sorinirimies/pi-junior/releases/tag/v0.1.9) — 2026-12-22
+
+
+### 🐛 Fixes
+
+- **deps:** Update semver to address ReDoS advisory ([`f309391`](https://github.com/sorinirimies/pi-junior/commit/f309391752c2c394c8845c700b0fd7bf50336111))
+- **deps:** Restore patched semver after nightly race ([`cccc799`](https://github.com/sorinirimies/pi-junior/commit/cccc79944366a0c6cc431a1ab28a4e0d5fd68454))
+
+### 🔧 Build & CI
+
+- **deps:** Bump Gitea workflow actions ([`155cd65`](https://github.com/sorinirimies/pi-junior/commit/155cd658c459b99d5626213ce7d0ef11a174f17e))
+- **deps:** Bump Gitea workflow actions ([`662525f`](https://github.com/sorinirimies/pi-junior/commit/662525f82549ae1346a8248be5836806fe280f8e))
+- **deps:** Bump taiki-e/install-action from 2.90.19 to 2.91.3 (#7) ([`79e3eaa`](https://github.com/sorinirimies/pi-junior/commit/79e3eaacc10ae946f335323447f0c4c7d058a4cf))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-12-15 (not released) ([`edbdce0`](https://github.com/sorinirimies/pi-junior/commit/edbdce061280ee206c6e96c71380ef487a464118))
+- Nightly dev-tooling lockfile update 2026-12-16 (not released) ([`ab8158d`](https://github.com/sorinirimies/pi-junior/commit/ab8158db89a00186dc8cfc855f168f4e0f2e02b1))
+- Nightly dev-tooling lockfile update 2026-12-17 (not released) ([`f6b90d7`](https://github.com/sorinirimies/pi-junior/commit/f6b90d73226ff93ad686c762063cea148fa1fcd7))
+- Nightly dev-tooling lockfile update 2026-12-18 (not released) ([`f292db8`](https://github.com/sorinirimies/pi-junior/commit/f292db8865c2bf65f7fc657b6fc2880d11cebcce))
+- Nightly dev-tooling lockfile update 2026-12-19 (not released) ([`cbeb023`](https://github.com/sorinirimies/pi-junior/commit/cbeb02340720be950ffde2c6208c16085c4f317b))
+- Nightly dev-tooling lockfile update 2026-12-21 (not released) ([`4d1af9c`](https://github.com/sorinirimies/pi-junior/commit/4d1af9c0d7e7d79678f7f056ac0099cf30740be0))
+- Nightly dev-tooling lockfile update 2026-12-22 (not released) ([`5c0890b`](https://github.com/sorinirimies/pi-junior/commit/5c0890b84d76cc72774230b536a650362deb7d90))
+- Nightly dev-tooling lockfile update 2026-12-22 (not released) ([`cfdd022`](https://github.com/sorinirimies/pi-junior/commit/cfdd0228b6dbceae1c9578ba2ca4813d6069229c))
 ## [0.1.8](https://github.com/sorinirimies/pi-junior/releases/tag/v0.1.8) — 2026-12-14
 
 
