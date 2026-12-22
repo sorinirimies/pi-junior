@@ -133,6 +133,10 @@ just install
 just check      # type check, tests with coverage, pack check, dependency policy
 ```
 
+The nightly dependency update verifies its artifact against the commit it started from.
+If `main` advances before the update is committed, the run stops rather than replacing
+newer changes; rerun the update on the current `main`.
+
 ## Layout
 
 - `extensions/junior.ts`: wiring (hook, tools, command, status line)
