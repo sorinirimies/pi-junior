@@ -3,6 +3,16 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.1.10](https://github.com/sorinirimies/pi-junior/releases/tag/v0.1.10) — 2026-12-23
+
+
+### 🐛 Fixes
+
+- **ci:** Reject stale dependency update artifacts ([`8de96e9`](https://github.com/sorinirimies/pi-junior/commit/8de96e93a928908bc112381945de37f869bb4537))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-12-23 (not released) ([`1d5f9e0`](https://github.com/sorinirimies/pi-junior/commit/1d5f9e0ee134555af7e6b9f7295c0c61f19797d5))
 ## [0.1.9](https://github.com/sorinirimies/pi-junior/releases/tag/v0.1.9) — 2026-12-22
 
 
