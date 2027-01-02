@@ -3,6 +3,28 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.1.11](https://github.com/sorinirimies/pi-junior/releases/tag/v0.1.11) — 2027-01-02
+
+
+### 🐛 Fixes
+
+- **ci:** Override vulnerable minimatch past its advisories ([`18dc160`](https://github.com/sorinirimies/pi-junior/commit/18dc160e6cfac8591740b7d6666e6d05c8d3ba34))
+
+### 🔧 Build & CI
+
+- **deps:** Bump taiki-e/install-action from 2.91.3 to 2.91.8 (#8) ([`97cfe2b`](https://github.com/sorinirimies/pi-junior/commit/97cfe2b801578b09e3474533c7ce20ac5035b441))
+- **deps:** Bump Gitea workflow actions ([`8783978`](https://github.com/sorinirimies/pi-junior/commit/8783978b98b43218c2aa3fbf0dcf3441681400d8))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-12-24 (not released) ([`f823842`](https://github.com/sorinirimies/pi-junior/commit/f82384281c821038104c383de6b449e16849d5ec))
+- Nightly dev-tooling lockfile update 2026-12-25 (not released) ([`7f10d7e`](https://github.com/sorinirimies/pi-junior/commit/7f10d7e91fd3a0f607a123a8792f7eb5ef8e5b5e))
+- Nightly dev-tooling lockfile update 2026-12-26 (not released) ([`20768fe`](https://github.com/sorinirimies/pi-junior/commit/20768fefd97b861d5825677cdfe53d0d8f156af7))
+- Nightly dev-tooling lockfile update 2026-12-28 (not released) ([`c4db78a`](https://github.com/sorinirimies/pi-junior/commit/c4db78abb034a9178ccf1b21e9e8fe81557500b9))
+- Nightly dev-tooling lockfile update 2026-12-29 (not released) ([`b964292`](https://github.com/sorinirimies/pi-junior/commit/b964292adebffbfc71a906d0718912d71e224909))
+- Nightly dev-tooling lockfile update 2026-12-30 (not released) ([`81a1c9e`](https://github.com/sorinirimies/pi-junior/commit/81a1c9e4b5c5b188d94b771b24edd5ba0423fc39))
+- Nightly dev-tooling lockfile update 2026-12-31 (not released) ([`6ce0b7a`](https://github.com/sorinirimies/pi-junior/commit/6ce0b7a8dc183a32c03112ce1cf6b8e779c7198a))
+- Nightly dev-tooling lockfile update 2027-01-01 (not released) ([`0145e60`](https://github.com/sorinirimies/pi-junior/commit/0145e60f8e7cd582f8f57a720bdd9f5283226ef1))
 ## [0.1.10](https://github.com/sorinirimies/pi-junior/releases/tag/v0.1.10) — 2026-12-23
 
 
